@@ -1,8 +1,8 @@
 {
- "date": "2026-11-28",
+ "date": "2026-11-29",
  "discounted": 390,
- "baseline": 384.0,
- "baseline_days": 12,
+ "baseline": 384,
+ "baseline_days": 13,
  "live": false,
  "detected": false,
  "reason": "",
