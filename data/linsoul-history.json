@@ -355,5 +355,12 @@
   "total": 805,
   "sale": false,
   "x_posts": 0
+ },
+ {
+  "date": "2027-01-02",
+  "discounted": 83,
+  "total": 805,
+  "sale": false,
+  "x_posts": 0
  }
 ]
